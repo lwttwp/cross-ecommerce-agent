@@ -1,0 +1,352 @@
+{
+  "food_cover": [
+    {
+      "file": "food_cover_g01_malay.jpg",
+      "sha256": "8b0678a63485636861a70db3f6de906a2afed839a2071363e0d61f8d57f01303",
+      "bytes": 147231
+    },
+    {
+      "file": "food_cover_sku0_malay.jpg",
+      "sha256": "84926ec2493ae04c8d3523c1debd8cbb8f994df63d35bd0052d35dc079137d26",
+      "bytes": 106205
+    },
+    {
+      "file": "food_cover_sku1_malay.jpg",
+      "sha256": "5a206ca6ecef9129caf6eae6e4332f948e35197577a6434aa105e87c196971e2",
+      "bytes": 102124
+    },
+    {
+      "file": "food_cover_sku2_malay.jpg",
+      "sha256": "ef953047266b37e7e9ea6f385f53abc7aa73e8b01b86c2966c5105a6f926e33b",
+      "bytes": 86701
+    },
+    {
+      "file": "food_cover_sku3_malay.jpg",
+      "sha256": "b02ced04642315c30b25323d449d2c6507683d04117a08de2bf7e6af96ee17a1",
+      "bytes": 110253
+    },
+    {
+      "file": "food_cover_sku4_malay.jpg",
+      "sha256": "59c46562543f49c90fcbafd107bfad187a3a2816c844ee7a63c6ef77528cdc19",
+      "bytes": 104098
+    },
+    {
+      "file": "food_cover_sku5_malay.jpg",
+      "sha256": "8732a7e3673059f8047a83fad48b964cccf65be79326b9bc513b504ebe9fbbdb",
+      "bytes": 95253
+    }
+  ],
+  "clear_bins": [
+    {
+      "file": "clear_bins_01_malay.jpg",
+      "sha256": "8d0080f733d47a3cabc56c8af774a9c48251dc6d295ac4d38673a906e81d7142",
+      "bytes": 32518
+    },
+    {
+      "file": "clear_bins_02_malay.jpg",
+      "sha256": "3c05f70c0a91eeed5aa25aa031fa1fd429637bdc0ac585ba9c8ceb969b2f7921",
+      "bytes": 34346
+    },
+    {
+      "file": "clear_bins_03_malay.jpg",
+      "sha256": "11d01d8c3aa6ee4074a94b409744e794f2a2a2546f3ba8fd2f341e9f562a2879",
+      "bytes": 33200
+    },
+    {
+      "file": "clear_bins_04_malay.jpg",
+      "sha256": "09f102ac84141ccb1b3ca80cd12e913efa2babb5f916df10445b15c7890839e2",
+      "bytes": 47855
+    },
+    {
+      "file": "clear_bins_05_malay.jpg",
+      "sha256": "b738588aa4ea5f506f483d97cf47d74fdc52eb144a4fdd899eb595f7cf1352ac",
+      "bytes": 42973
+    },
+    {
+      "file": "clear_bins_09_malay.jpg",
+      "sha256": "55902053b54aa1f20d085db5749233189910ab5a1a39fd00c63b9fc3c7ec6de4",
+      "bytes": 28361
+    }
+  ],
+  "tiered_rack": [
+    {
+      "file": "tiered_rack_01_malay.jpg",
+      "sha256": "be32c2c35b6da30d974c0cd3da9b3bb1f3c1a933abf88323c918e565fb9a3a9e",
+      "bytes": 187889
+    },
+    {
+      "file": "tiered_rack_02_malay.jpg",
+      "sha256": "9d06a642b7b3ec603984f212f65683cc565810ac4f575ecca641858ae1adcd70",
+      "bytes": 119429
+    },
+    {
+      "file": "tiered_rack_03_malay.jpg",
+      "sha256": "c3185f5b2134555734513583d4e630fbb3258a87209c41cefcc80d2e36a55658",
+      "bytes": 187468
+    },
+    {
+      "file": "tiered_rack_04_malay.jpg",
+      "sha256": "d676c50a30534c941076ea12f3f70b4f024d0fc0a28a548dfca4ff68d88e045b",
+      "bytes": 111402
+    },
+    {
+      "file": "tiered_rack_05_malay.jpg",
+      "sha256": "44a0430f0ff996d1fd68f684f90633e3da6e4c144a47e3eb223a7481ceaff36d",
+      "bytes": 217993
+    }
+  ],
+  "metal_spray": [
+    {
+      "file": "metal_spray_01_malay.jpg",
+      "sha256": "11b1ba02c65f083d9c1cf6a349cedfdc254200cc4f96f0b10bc0e508a87c6b4b",
+      "bytes": 13029
+    },
+    {
+      "file": "metal_spray_02_malay.jpg",
+      "sha256": "fa264d8c884ae5147c9020fdf3fda1d2ee7bd4713f06b7e113547e4188bdcd0c",
+      "bytes": 16079
+    },
+    {
+      "file": "metal_spray_03_malay.jpg",
+      "sha256": "7bafc7345e56e0dadc1904aa4fd3284d498066a96e321ae3196802bb025a4bc3",
+      "bytes": 44827
+    },
+    {
+      "file": "metal_spray_04_malay.jpg",
+      "sha256": "9561c6e200d2fe9c7194de57178685a0787f573491f19f673c96f18ae45e6c07",
+      "bytes": 49767
+    },
+    {
+      "file": "metal_spray_05_malay.jpg",
+      "sha256": "cf4de6d32b6c0fb619e3c308bcb0ce67548d039d41b145ecca1d9f4afa6846a5",
+      "bytes": 12257
+    },
+    {
+      "file": "metal_spray_06_malay.jpg",
+      "sha256": "0f87b462bf2c81835e81ad7b50e6f854d7aa1ea87e62c5781b7c4ff9c4d4cdc3",
+      "bytes": 11121
+    },
+    {
+      "file": "metal_spray_07_malay.jpg",
+      "sha256": "753ed803b82d373251497dd9f73cdac6db33bb32890e6e7a672ac2218915708a",
+      "bytes": 48398
+    },
+    {
+      "file": "metal_spray_09_malay.jpg",
+      "sha256": "c686e94b3ca3ab1c405134499b153948907e19750b5ed4867a8d0a4a27c60ed4",
+      "bytes": 56902
+    }
+  ],
+  "cutlery_drainer": [
+    {
+      "file": "cutlery_drainer_01_malay.jpg",
+      "sha256": "41d6c4e24da6d04864ca2912db22bd8acd22f792cb7d5d73cb8aed448086c5b1",
+      "bytes": 127197
+    },
+    {
+      "file": "cutlery_drainer_02_malay.jpg",
+      "sha256": "eadf89850a08c2f29f3eea8bf3473b66a34fbe0cc9e4e71c2c53989074ed2016",
+      "bytes": 143007
+    },
+    {
+      "file": "cutlery_drainer_03_malay.jpg",
+      "sha256": "1ac14d31d0163c6ed88cb8dc11259337467d45b2442c0ad00c190c5df55e09b2",
+      "bytes": 139608
+    },
+    {
+      "file": "cutlery_drainer_04_malay.jpg",
+      "sha256": "1713f8ccf4ff98775cf600a64c55fe1554e57f32883323cf3cc619a9a277435e",
+      "bytes": 52655
+    },
+    {
+      "file": "cutlery_drainer_05_malay.jpg",
+      "sha256": "ae8a544479e097fbb04597bda8ecaf4411b12a2ecf36d009a86baf0fbdda884b",
+      "bytes": 49511
+    },
+    {
+      "file": "cutlery_drainer_06_malay.jpg",
+      "sha256": "3aa4dfd414dcbdb3a4055d1293c6de2ea9e6f0559d721910bfcc4c1fd8fda0e6",
+      "bytes": 26213
+    },
+    {
+      "file": "cutlery_drainer_07_malay.jpg",
+      "sha256": "bf43e36975b567807681045751eae458d8d6220adc96f3bc8128c4140c14b9f0",
+      "bytes": 27402
+    },
+    {
+      "file": "cutlery_drainer_08_malay.jpg",
+      "sha256": "9c362a6050ec9697d49c0543305d667f80b96136cf5f74261e7687029d53198e",
+      "bytes": 26037
+    },
+    {
+      "file": "cutlery_drainer_09_malay.jpg",
+      "sha256": "a8be09586a2b2d657d9865ad53c3dd1605ae3fc6bb9ecbf30a7d1ff310629f09",
+      "bytes": 27017
+    }
+  ],
+  "lidded_organizer": [
+    {
+      "file": "lidded_organizer_01_malay.jpg",
+      "sha256": "70952053e707914e504dbcda11e0704e863257b4cabf41bf2e738655e3a88e05",
+      "bytes": 89273
+    },
+    {
+      "file": "lidded_organizer_02_malay.jpg",
+      "sha256": "56ca26991b135d27f28157fc6114b733582428ace6ea7273018611d0d1d1dc4b",
+      "bytes": 61492
+    },
+    {
+      "file": "lidded_organizer_03_malay.jpg",
+      "sha256": "6e1435a06bcb8f528410a61b8d9f4281be0cc0e3a3dd7ded01512d2ed9d253ae",
+      "bytes": 70072
+    },
+    {
+      "file": "lidded_organizer_04_malay.jpg",
+      "sha256": "5a66318384300d78d5f6713c3012373a1bc33a189ff9a722839e57a34243f98b",
+      "bytes": 70299
+    },
+    {
+      "file": "lidded_organizer_05_malay.jpg",
+      "sha256": "a269e2e67009cc57a40697ec8905eea797850285571cdccf69aa784fc27a319e",
+      "bytes": 77821
+    }
+  ],
+  "glass_spray": [
+    {
+      "file": "glass_spray_01_malay.jpg",
+      "sha256": "c2b730906b60066d8229060f1960150345959799d9940d498d2f0b5d1c847ade",
+      "bytes": 362654
+    },
+    {
+      "file": "glass_spray_02_malay.jpg",
+      "sha256": "c2540212892931b5b23261bdcfd07111b9b2135f3e5527e06ebbc9824e4f18d0",
+      "bytes": 308019
+    },
+    {
+      "file": "glass_spray_03_malay.jpg",
+      "sha256": "5d84cfcae9823c2488f65526061533c3117784407693117875b75d5b5ef192af",
+      "bytes": 370625
+    },
+    {
+      "file": "glass_spray_04_malay.jpg",
+      "sha256": "bc64c8cbb1af70aa705237bfe67546223ee5c7a00177160b04fd129721d7e072",
+      "bytes": 352798
+    },
+    {
+      "file": "glass_spray_05_malay.jpg",
+      "sha256": "3ede9ae89ea41355d449be1e4f6a23099256d603e26fd3240cf8190e45264849",
+      "bytes": 149329
+    }
+  ],
+  "ceiling_trim": [
+    {
+      "file": "ceiling_trim_01_malay.jpg",
+      "sha256": "482bc90f2ddfd74395b69850fea2e9f20df1a0e9576666de6921b69ae233ae82",
+      "bytes": 152704
+    },
+    {
+      "file": "ceiling_trim_02_malay.jpg",
+      "sha256": "382ff0b2ff003d420228028a2137e12d749c1f3ad34c28b5d552657f2f161352",
+      "bytes": 142642
+    },
+    {
+      "file": "ceiling_trim_03_malay.jpg",
+      "sha256": "c092ce933aeb1963c336209e912f25fd969fd5b300aa5312afefd9308efcf5b6",
+      "bytes": 165232
+    },
+    {
+      "file": "ceiling_trim_04_malay.jpg",
+      "sha256": "e3d8ebe7322248cb885584e2f5442f70c6f0301299327c8acd3739e3259d542a",
+      "bytes": 140835
+    },
+    {
+      "file": "ceiling_trim_05_malay.jpg",
+      "sha256": "bcba53a8b6c86258daf45c3991613fe8b2c232baf617b15aeb757aa84b5188f7",
+      "bytes": 144807
+    },
+    {
+      "file": "ceiling_trim_06_malay.jpg",
+      "sha256": "6f853fb66c791db51557487481741f7d765514700113dfcfd4f86ebc37a1e31d",
+      "bytes": 150918
+    },
+    {
+      "file": "ceiling_trim_07_malay.jpg",
+      "sha256": "e536fc84333530245e02e2c44cf6d4faeae724371b2939f3616c0fbe299c8240",
+      "bytes": 114252
+    },
+    {
+      "file": "ceiling_trim_08_malay.jpg",
+      "sha256": "639be98fdef4e8cafa40dd401e8bcb399b8180577ebbb38f8d9764d2a5d00151",
+      "bytes": 164721
+    }
+  ],
+  "leather_wall_panel": [
+    {
+      "file": "leather_wall_panel_01_malay.jpg",
+      "sha256": "983707586646a9be46a55c64c39190f49a81cf19a387484c8b4396366a5955f5",
+      "bytes": 253979
+    },
+    {
+      "file": "leather_wall_panel_02_malay.jpg",
+      "sha256": "4150b5e213d4cc7809a1333453c4746b05a1aba3120ad6ae254f6f27affacab4",
+      "bytes": 260319
+    },
+    {
+      "file": "leather_wall_panel_04_malay.jpg",
+      "sha256": "8fcc69277a72ca305469a4172776909fa1cb5f0c5f72d6ce1b14e670d518fbd0",
+      "bytes": 109322
+    },
+    {
+      "file": "leather_wall_panel_05_malay.jpg",
+      "sha256": "372018c9216068e96267dead0d284289829e3c5c6bc395306eea9a7f75abfe6a",
+      "bytes": 110911
+    },
+    {
+      "file": "leather_wall_panel_06_malay.jpg",
+      "sha256": "b57f622ebcca7a01c31200328f983678db3b8f65a8fb334b239417a9ca2cbcd1",
+      "bytes": 80990
+    }
+  ],
+  "red_flowers": [
+    {
+      "file": "red_flowers_01_malay.jpg",
+      "sha256": "e0e7a4e4aa9efaab55db4c80fa2c1a37ce968af84ecdd0a934d2b74809832534",
+      "bytes": 449832
+    },
+    {
+      "file": "red_flowers_02_malay.jpg",
+      "sha256": "0a9f711cda4ed82657b0257b6bc1d7a9a33192b1b7c490261d61181e9fd7c902",
+      "bytes": 139850
+    },
+    {
+      "file": "red_flowers_03_malay.jpg",
+      "sha256": "5fb296c68eac25813b544b78a05771d8756ff6353c299c5668fb4b68a274f844",
+      "bytes": 538898
+    },
+    {
+      "file": "red_flowers_04_malay.jpg",
+      "sha256": "6a0925b399e2f6a122e25805fcef143d96bbaeae5c6c986519dddfc83577b363",
+      "bytes": 529485
+    },
+    {
+      "file": "red_flowers_05_malay.jpg",
+      "sha256": "3f3410cbbbd7f67a58e2173f9d93c7dfb1e851c62b82a329e204c58b1f6646d2",
+      "bytes": 515873
+    },
+    {
+      "file": "red_flowers_06_malay.jpg",
+      "sha256": "161a9302bd8d10bb6d0877e4adf44922baa48fa8a1d57e5853d34e1c999c8a0f",
+      "bytes": 210129
+    },
+    {
+      "file": "red_flowers_07_malay.jpg",
+      "sha256": "4bca2424fe0932e56cdbefc1f806d2b00da5808079a3fd655612149dce38b045",
+      "bytes": 169912
+    },
+    {
+      "file": "red_flowers_08_malay.jpg",
+      "sha256": "51f2dc42e89e596dee25c8e4d63dd72c6b539274222c75c900dbc1b7929a3295",
+      "bytes": 555196
+    }
+  ]
+}
